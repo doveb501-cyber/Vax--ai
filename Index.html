@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VAX AI - Video Studio</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #080d18;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+header {
+  text-align: center;
+  padding: 25px;
+  border-bottom: 1px solid #263247;
+}
+h1 { color: #55e5ff; font-size: 36px; }
+main { max-width: 700px; margin: 25px auto; padding: 15px; }
+.panel {
+  background: #111c2d;
+  border: 1px solid #293a53;
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+textarea, select {
+  width: 100%;
+  padding: 14px;
+  margin: 12px 0;
+  border-radius: 8px;
+  background: #091323;
+  color: white;
+  border: 1px solid #344761;
+}
+button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #12c9e8;
+  color: #07111c;
+  font-weight: bold;
+}
+.feature {
+  padding: 14px;
+  margin: 10px 0;
+  background: #17253a;
+  border-radius: 9px;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>VAX AI</h1>
+<p>Your Vision. Your Creation.</p>
+</header>
+<main>
+<section class="panel">
+<h2>AI Video Studio</h2>
+<p>Describe the video you want to create.</p>
+<textarea id="prompt" rows="4" placeholder="Describe your video..."></textarea>
+<select id="duration">
+<option>1 minute</option>
+<option>2 minutes</option>
+<option>3 minutes</option>
+<option>4 minutes</option>
+<option>5 minutes</option>
+</select>
+<button onclick="createVideo()">Start creating</button>
+<p id="status">VAX AI development preview.</p>
+</section>
+<section class="panel">
+<h2>VAX AI Features</h2>
+<div class="feature">🎬 Text-to-video</div>
+<div class="feature">🖼️ Image-to-video</div>
+<div class="feature">👤 Authorized avatar replacement</div>
+<div class="feature">🌄 Background replacement</div>
+<div class="feature">🎥 Live video transformation</div>
+</section>
+</main>
+<script>
+function createVideo() {
+const prompt = document.getElementById("prompt").value.trim();
+const duration = document.getElementById("duration").value;
+const status = document.getElementById("status");
+if (!prompt) {
+status.textContent = "Please describe your video first.";
+return;
+}
+status.textContent = "VAX AI interface ready. Video generation engine is still under development. Requested duration: " + duration;
+}
+</script>
+</body>
+</html>
